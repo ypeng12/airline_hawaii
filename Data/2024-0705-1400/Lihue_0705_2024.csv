@@ -1,0 +1,15 @@
+Airline,Flight,To,Sched.,Updated
+HA,HA204,"Honolulu, HI",11:10,11:07
+AS,AS840,"Seattle, WA",11:13,11:06
+HA,HA234,"Honolulu, HI",11:45,
+WN,WN2355,"Honolulu, HI",11:50,11:50
+HA,HA66,"Sacramento, CA",12:00,
+HA,HA254,"Honolulu, HI",12:25,
+UA,UA1563,"San Francisco, CA",12:52,12:52
+AS,AS577,"San Jose, CA",12:59,12:59
+HA,HA264,"Honolulu, HI",13:03,
+HA,HA68,"Oakland, CA",13:05,
+UA,UA466,"Los Angeles, CA",13:09,13:09
+HA,HA64,"Los Angeles, CA",13:35,
+AA,AA266,"Los Angeles, CA",13:42,13:42
+HA,HA274,"Honolulu, HI",13:59,

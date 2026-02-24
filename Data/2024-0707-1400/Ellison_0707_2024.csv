@@ -1,0 +1,16 @@
+Airline,Flight,To,Sched.,Updated
+WN,WN2071,"Honolulu, HI",10:15,10:10
+HA,HA239,"Kahului, HI",10:18,10:16
+AS,AS808,"Seattle, WA",10:59,10:59
+HA,HA197,"Honolulu, HI",11:15,
+HA,HA217,"Honolulu, HI",11:40,
+KAI,KAI107,"Oakland, CA",12:20,12:20
+HA,HA339,"Kahului, HI",12:25,
+SY,SY8502,"Los Angeles, CA",12:25,16:30
+UA,UA1205,"Los Angeles, CA",12:25,12:25
+AS,AS882,"Portland, OR",12:29,12:29
+HA,HA247,"Honolulu, HI",12:35,
+WN,WN2504,"Los Angeles, CA",12:35,
+WN,WN2550,"Honolulu, HI",12:55,
+HA,HA267,"Honolulu, HI",13:15,
+UA,UA1711,"San Francisco, CA",13:15,13:15

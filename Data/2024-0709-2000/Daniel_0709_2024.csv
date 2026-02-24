@@ -1,0 +1,241 @@
+Airline,Flight,To,Sched.,Updated
+HA,HA78,"Los Angeles, CA",09:30,10:59
+WN,WN2187,"Hilo, HI",10:55,11:09
+HA,HA246,"Kahului, HI",10:59,10:56
+AAH,AAH48,"Kailua/Kona, HI",11:00,11:30
+AAH,AAH24,"Kahului, HI",11:00,10:58
+HA,HA248,"Kailua/Kona, HI",11:00,10:54
+WN,WN2218,"Phoenix, AZ",11:00,12:25
+STT,STT464,"Lanai City, HI",11:03,11:11
+AS,AS892,"San Diego, CA",11:04,11:04
+KH,KH24,"Kahului, HI",11:05,10:58
+CPT,CPT977,"Lanai City, HI",11:05,11:38
+HA,HA70,"Long Beach, CA",11:05,11:17
+9X,9X552,"Lanai City, HI",11:05,11:34
+HA,HA232,"Hilo, HI",11:10,11:08
+WN,WN1567,"Kailua/Kona, HI",11:10,11:12
+HA,HA233,"Lihue, HI",11:14,11:14
+UA,UA1557,"Los Angeles, CA",11:15,11:21
+AAH,AAH504,"Hilo, HI",11:30,11:43
+HA,HA256,"Kahului, HI",11:30,11:30
+9X,9X740,"Kaunakakai, HI",11:30,
+CPT,CPT8668,"Lahaina, HI",11:40,11:13
+CPT,CPT812,"Lihue, HI",11:45,
+CPT,CPT8714,"Lanai City, HI",11:45,
+STT,STT216,"Lanai City, HI",11:45,
+UA,UA1947,"San Francisco, CA",11:45,11:40
+CPT,CPT8717,"Kaunakakai, HI",11:50,11:24
+CPT,CPT8674,"Lihue, HI",11:50,11:45
+WN,WN2029,"Kahului, HI",11:50,11:53
+HA,HA278,"Kailua/Kona, HI",11:55,12:01
+AS,AS834,"Portland, OR",12:00,12:05
+HA,HA26,"Portland, OR",12:00,12:16
+STT,STT2012,"Lanai City, HI",12:00,
+R9,R96,"Lanai City, HI",12:00,
+WN,WN4006,"Sacramento, CA",12:05,11:59
+HA,HA48,"Oakland, CA",12:10,12:14
+HA,HA266,"Kahului, HI",12:10,12:10
+9X,9X787,"Kaunakakai, HI",12:10,
+WN,WN2416,"Long Beach, CA",12:15,12:22
+HA,HA262,"Hilo, HI",12:17,12:16
+HA,HA44,"San Jose, CA",12:20,12:21
+DL,DL495,"Los Angeles, CA",12:35,12:31
+9X,9X798,"Kaunakakai, HI",12:40,
+WN,WN1947,"Lihue, HI",12:40,12:38
+HA,HA276,"Kahului, HI",12:45,12:42
+HA,HA288,"Kailua/Kona, HI",12:45,12:42
+HA,HA283,"Lihue, HI",12:46,12:47
+HA,HA16,"San Diego, CA",12:55,13:04
+HA,HA22,"Seattle, WA",13:05,13:11
+HA,HA296,"Kahului, HI",13:05,13:05
+AA,AA162,"Los Angeles, CA",13:07,12:57
+HA,HA20,"Sacramento, CA",13:10,13:08
+WN,WN2584,"San Jose, CA",13:10,13:20
+HA,HA80,"Ontario, CA",13:15,13:27
+AS,AS876,"San Francisco, CA",13:18,13:36
+DL,DL522,"Seattle, WA",13:20,13:29
+9X,9X208,"Kaunakakai, HI",13:20,
+UA,UA1157,"Los Angeles, CA",13:20,13:23
+HA,HA316,"Kahului, HI",13:25,13:54
+P9,P9801,"Los Angeles, CA",13:30,
+HA,HA2,"Los Angeles, CA",13:30,13:50
+UA,UA1141,"San Francisco, CA",13:30,13:30
+HA,HA293,"Lihue, HI",13:35,13:35
+9X,9X682,"Lanai City, HI",13:35,
+WN,WN4687,"Los Angeles, CA",13:40,15:30
+HA,HA318,"Kailua/Kona, HI",13:45,13:53
+STT,STT220,"Lanai City, HI",13:45,
+WN,WN1102,"San Diego, CA",13:50,13:49
+WN,WN4722,"Hilo, HI",13:55,14:04
+HA,HA12,"San Francisco, CA",14:00,14:00
+9X,9X954,"Kaunakakai, HI",14:00,
+WN,WN2721,"Kailua/Kona, HI",14:00,14:00
+AS,AS866,"Los Angeles, CA",14:05,13:59
+HA,HA323,"Lihue, HI",14:05,
+HA,HA322,"Hilo, HI",14:15,14:19
+HA,HA326,"Kahului, HI",14:15,14:36
+HA,HA36,"Phoenix, AZ",14:20,14:32
+K4,K4369,"Los Angeles, CA",14:30,
+HA,HA343,"Lihue, HI",14:35,14:38
+WN,WN2795,"Kahului, HI",14:35,14:35
+HA,HA348,"Kailua/Kona, HI",14:59,15:13
+KH,KH7002,"Los Angeles, CA",15:00,
+HA,HA18,"Las Vegas, NV",15:00,15:01
+HA,HA346,"Kahului, HI",15:00,15:02
+UA,UA1636,"Los Angeles, CA",15:00,15:02
+WN,WN3948,"Lihue, HI",15:05,15:01
+AS,AS896,"Seattle, WA",15:09,15:11
+AA,AA284,"Los Angeles, CA",15:11,15:14
+DL,DL836,"Atlanta, GA",15:15,15:29
+HA,HA362,"Hilo, HI",15:15,15:36
+9X,9X849,"Lanai City, HI",15:15,
+WN,WN2867,"Oakland, CA",15:15,15:16
+DL,DL969,"Detroit, MI",15:20,15:33
+HA,HA356,"Kahului, HI",15:20,15:18
+KH,KH26,"Kahului, HI",15:25,
+9X,9X583,"Kalaupapa, HI",15:25,
+STT,STT936,"Lanai City, HI",15:25,
+UA,UA724,"San Francisco, CA",15:30,15:46
+HA,HA353,"Lihue, HI",15:35,15:33
+HA,HA50,"New York, NY",15:40,
+HA,HA368,"Kailua/Kona, HI",15:45,15:40
+WN,WN4718,"Kahului, HI",15:45,15:41
+AS,AS830,"San Jose, CA",15:48,
+STT,STT224,"Lanai City, HI",15:50,
+HA,HA363,"Lihue, HI",16:00,15:55
+KAF,KAF1,"Camp Springs, MD",16:00,
+9X,9X210,"Kaunakakai, HI",16:00,
+9X,9X596,"Lanai City, HI",16:05,
+9X,9X522,"Lahaina, HI",16:10,
+HA,HA366,"Kahului, HI",16:15,16:14
+FX,FX1800,"Oakland, CA",16:30,16:43
+WN,WN3016,"Lihue, HI",16:30,16:25
+HA,HA383,"Lihue, HI",16:35,16:30
+WN,WN3032,"Kahului, HI",16:35,16:48
+DL,DL309,"Minneapolis, MN",16:40,16:52
+HA,HA386,"Kahului, HI",16:40,16:37
+WN,WN4727,"Kailua/Kona, HI",16:40,16:35
+HA,HA378,"Kailua/Kona, HI",16:49,16:55
+WN,WN3124,"Hilo, HI",17:10,
+DL,DL190,"New York, NY",17:15,17:15
+HA,HA392,"Hilo, HI",17:15,
+HA,HA393,"Lihue, HI",17:15,17:25
+UA,UA218,"Chicago, IL",17:15,17:15
+HA,HA506,"Kahului, HI",17:19,
+KH,KH42,"Kailua/Kona, HI",17:30,
+WN,WN3161,"Kahului, HI",17:35,17:43
+STT,STT228,"Lanai City, HI",17:42,17:42
+AA,AA115,"Dallas-Fort Worth, TX",17:45,17:45
+HA,HA516,"Kahului, HI",17:45,
+HA,HA518,"Kailua/Kona, HI",17:45,
+UA,UA394,"Houston, TX",17:45,17:45
+HA,HA526,"Kahului, HI",18:15,
+WN,WN3269,"Kahului, HI",18:30,
+HA,HA513,"Lihue, HI",18:35,
+WN,WN3217,"Kailua/Kona, HI",18:35,
+9X,9X714,"Lanai City, HI",18:40,
+WN,WN3256,"Lihue, HI",18:40,
+HA,HA542,"Hilo, HI",18:50,
+9X,9X864,"Kaunakakai, HI",18:50,
+AA,AA102,"Dallas-Fort Worth, TX",19:00,19:00
+HA,HA84,"Salt Lake City, UT",19:00,
+HA,HA82,"Austin, TX",19:05,
+WN,WN3379,"Kahului, HI",19:20,20:02
+WN,WN2901,"Hilo, HI",19:25,
+HA,HA552,"Hilo, HI",19:30,
+HA,HA556,"Kahului, HI",19:30,
+UA,UA252,"Houston, TX",19:50,19:50
+HA,HA568,"Kailua/Kona, HI",20:09,
+AS,AS802,"Seattle, WA",20:10,20:10
+UA,UA383,"Denver, CO",20:10,20:10
+HA,HA563,"Lihue, HI",20:15,
+WN,WN3491,"Kahului, HI",20:20,20:20
+HA,HA4,"Los Angeles, CA",20:40,
+DL,DL347,"Salt Lake City, UT",20:45,20:45
+DL,DL658,"Los Angeles, CA",21:00,21:00
+AS,AS828,"Anchorage, AK",21:07,21:07
+AA,AA693,"Phoenix, AZ",21:12,21:12
+KH,KH44,"Kailua/Kona, HI",21:15,
+AS,AS571,"San Francisco, CA",21:35,21:35
+UA,UA534,"Los Angeles, CA",21:40,21:40
+UA,UA1806,"Denver, CO",21:50,21:50
+HA,HA8,"Las Vegas, NV",22:30,
+UA,UA396,"San Francisco, CA",22:30,22:30
+DL,DL440,"Seattle, WA",22:35,22:35
+AS,AS1110,"San Diego, CA",22:38,00:36
+AA,AA144,"Los Angeles, CA",22:38,22:38
+KH,KH550,"Hilo, HI",22:45,
+AS,AS293,"Seattle, WA",23:00,23:00
+UA,UA1251,"Los Angeles, CA",23:00,23:00
+KH,KH218,"Kahului, HI",23:10,
+UA,UA1712,"San Francisco, CA",23:30,23:30
+KH,KH11,"Lihue, HI",23:45,
+KH,KH220,"Kahului, HI",00:45,
+KH,KH56,"Hilo, HI",01:40,
+KH,KH222,"Kahului, HI",02:00,
+KH,KH46,"Kailua/Kona, HI",02:30,
+KH,KH15,"Lihue, HI",03:20,
+KH,KH224,"Kahului, HI",04:20,
+KH,KH442,"Kailua/Kona, HI",04:30,
+9X,9X822,"Kaunakakai, HI",05:15,
+KH,KH17,"Lihue, HI",05:25,
+HA,HA113,"Lihue, HI",05:36,
+HA,HA128,"Kailua/Kona, HI",05:45,
+HA,HA116,"Kahului, HI",05:55,
+9X,9X680,"Lanai City, HI",06:00,
+9X,9X724,"Kaunakakai, HI",06:00,
+WN,WN744,"Hilo, HI",06:00,
+HA,HA122,"Hilo, HI",06:05,
+WN,WN997,"Lihue, HI",06:05,
+WN,WN1172,"Kahului, HI",06:15,
+HA,HA126,"Kahului, HI",06:19,
+9X,9X706,"Kaunakakai, HI",06:25,
+HA,HA123,"Lihue, HI",06:30,
+HA,HA148,"Kailua/Kona, HI",06:30,
+WN,WN1153,"Kailua/Kona, HI",06:35,
+AS,AS888,"Seattle, WA",07:00,07:00
+KH,KH113,"Lihue, HI",07:00,
+DL,DL368,"Los Angeles, CA",07:00,07:00
+HA,HA142,"Hilo, HI",07:00,
+WN,WN2122,"Las Vegas, NV",07:00,
+UA,UA372,"San Francisco, CA",07:00,07:00
+HA,HA143,"Lihue, HI",07:22,
+HA,HA10,"Los Angeles, CA",07:25,
+9X,9X672,"Lanai City, HI",07:25,
+WN,WN4716,"Kahului, HI",07:30,
+HA,HA146,"Kahului, HI",07:35,
+HA,HA158,"Kailua/Kona, HI",07:45,
+HA,HA166,"Kahului, HI",08:00,
+WN,WN4334,"Phoenix, AZ",08:00,
+UA,UA1221,"Los Angeles, CA",08:00,08:00
+HA,HA6,"Las Vegas, NV",08:05,
+HA,HA162,"Hilo, HI",08:05,
+WN,WN1705,"San Diego, CA",08:10,
+WN,WN4494,"San Jose, CA",08:20,
+HA,HA178,"Kailua/Kona, HI",08:25,
+9X,9X506,"Lahaina, HI",08:25,
+9X,9X952,"Kaunakakai, HI",08:35,
+WN,WN1826,"Kailua/Kona, HI",08:35,
+9X,9X658,"Lanai City, HI",08:40,
+9X,9X999,"Kalaupapa, HI",08:45,
+WN,WN1888,"Oakland, CA",08:50,
+HA,HA198,"Kailua/Kona, HI",09:00,
+HA,HA202,"Hilo, HI",09:00,
+HA,HA183,"Lihue, HI",09:05,
+HA,HA78,"Los Angeles, CA",09:30,
+HA,HA203,"Lihue, HI",09:30,
+HA,HA216,"Kahului, HI",09:30,
+WN,WN4720,"Kahului, HI",09:40,
+9X,9X856,"Kaunakakai, HI",09:45,
+WN,WN4170,"Las Vegas, NV",09:45,
+WN,WN1696,"Lihue, HI",09:50,
+HA,HA208,"Kailua/Kona, HI",09:55,
+9X,9X694,"Lanai City, HI",09:55,
+KH,KH48,"Kailua/Kona, HI",10:20,
+HA,HA222,"Hilo, HI",10:20,
+HA,HA223,"Lihue, HI",10:30,
+AS,AS816,"Seattle, WA",10:32,10:32
+WN,WN4808,"Los Angeles, CA",10:35,
+9X,9X206,"Kaunakakai, HI",10:40,
+KH,KH504,"Hilo, HI",10:50,
+WN,WN2187,"Hilo, HI",10:55,

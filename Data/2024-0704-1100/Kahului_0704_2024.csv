@@ -1,0 +1,23 @@
+Airline,Flight,To,Sched.,Updated
+HA,HA125,"Honolulu, HI",7:30 AM,7:23 AM
+LXJ,LXJ505,"Las Vegas, NV",7:30 AM,
+WN,WN1548,"Kailua/Kona, HI",7:35 AM,7:33 AM
+WN,WN232,"Las Vegas, NV",7:45 AM,7:40 AM
+HA,HA145,"Honolulu, HI",8:10 AM,8:13 AM
+WN,WN1697,"Honolulu, HI",8:10 AM,8:10 AM
+9X,9X756,"Lanai City, HI",8:15 AM,8:15 AM
+9X,9X609,"Kaunakakai, HI",8:20 AM,8:20 AM
+9X,9X604,"Hana, HI",8:25 AM,8:25 AM
+HA,HA155,"Honolulu, HI",8:45 AM,
+WN,WN4729,"Honolulu, HI",9:00 AM,9:00 AM
+HA,HA165,"Honolulu, HI",9:11 AM,
+WN,WN1979,"Oakland, CA",9:30 AM,9:30 AM
+HA,HA175,"Honolulu, HI",9:31 AM,
+HA,HA185,"Honolulu, HI",9:55 AM,
+9X,9X877,"Kaunakakai, HI",9:55 AM,
+HA,HA195,"Honolulu, HI",10:15 AM,
+9X,9X602,"Kaunakakai, HI",10:25 AM,
+AS,AS806,"San Diego, CA",10:27 AM,10:27 AM
+9X,9X2403,"Hana, HI",10:30 AM,10:30 AM
+HA,HA58,"San Diego, CA",10:40 AM,
+HA,HA46,"San Jose, CA",10:50 AM,
