@@ -79,8 +79,8 @@ def aggregate_hawaii_data(root_dir):
     return combined_df
 
 if __name__ == "__main__":
-    data_root = r'C:\Users\pengy\OneDrive\Desktop\Hawaii\Data'
-    output_path = r'C:\Users\pengy\OneDrive\Desktop\Hawaii\Data\aggregated_hawaii_flights.csv'
+    data_root = 'Data'
+    output_path = 'aggregated_hawaii_flights.csv'
     
     df = aggregate_hawaii_data(data_root)
     if df is not None:

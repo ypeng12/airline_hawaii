@@ -1,0 +1,33 @@
+Airline,Flight,To,Sched.,Updated
+WN,WN4729,"Honolulu, HICancelled9:00 AM 5",,
+HA,HA175,"Honolulu, HI",9:31,13:09
+AS,AS806,"San Diego, CA",10:27,10:27
+HA,HA58,"San Diego, CA",10:40,10:35
+HA,HA46,"San Jose, CADeparted",10:50,10:43
+9X,9X650,"Kaunakakai, HI",10:55,
+HA,HA205,"Honolulu, HI",11:00,
+WN,WN2233,"Las Vegas, NV",11:05,11:07
+HA,HA60,"Sacramento, CA",11:10,
+WN,WN2242,"Honolulu, HI",11:10,11:39
+HA,HA230,"Kailua/Kona, HI",11:29,
+HA,HA249,"Lihue, HI",11:46,
+AS,AS862,"Seattle, WA",11:52,11:52
+HA,HA32,"Las Vegas, NV",12:10,
+9X,9X750,"Lanai City, HI",12:10,12:13
+HA,HA72,"Long Beach, CA",12:15,
+HA,HA245,"Honolulu, HI",12:18,
+9X,9X653,"Kailua/Kona, HI",12:20,12:12
+WN,WN760,"Sacramento, CA",12:40,
+HA,HA40,"Portland, OR",12:45,
+HA,HA349,"Lihue, HI",12:50,
+9X,9X611,"Kaunakakai, HI",12:55,
+UA,UA1722,"San Francisco, CA",12:55,12:51
+HA,HA42,"San Francisco, CA",13:00,
+UA,UA285,"Los Angeles, CA",13:05,13:05
+AS,AS823,"Portland, OR",13:17,13:20
+AA,AA254,"Los Angeles, CA",13:22,13:18
+DL,DL355,"Los Angeles, CA",13:30,13:28
+HA,HA330,"Kailua/Kona, HI",13:30,
+WN,WN2642,"Honolulu, HI",13:30,13:28
+HA,HA275,"Honolulu, HI",13:40,
+9X,9X739,"Kaunakakai, HI",13:50,
